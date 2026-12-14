@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build output
+.next/
+dist/
+build/
+out/
+coverage/
+
+# Environment dan secret
+.env
+.env.*
+!.env.example
+
+# Log dan file lokal
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Prisma / database lokal
+*.db
+*.sqlite
+
+# File sementara
+tmp/
+temp/
