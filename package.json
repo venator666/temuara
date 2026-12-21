@@ -1,0 +1,13 @@
+{
+  "name": "temuara",
+  "private": true,
+  "description": "Platform booking dan manajemen event untuk portfolio",
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @temuara/web --filter @temuara/api run dev",
+    "lint": "pnpm -r run lint",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "build": "pnpm -r run build"
+  }
+}

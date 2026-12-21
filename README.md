@@ -28,17 +28,52 @@ issue Milestone 0; lihat `docs/prd.md` dan `docs/team-workflow.md`.
 
 ## Menjalankan proyek
 
-Instruksi final dilengkapi setelah scaffold Milestone 0 selesai. Garis besarnya:
+### Prasyarat
+
+- Node.js 22 atau lebih baru
+- pnpm 9
+
+### Install dari root monorepo
+
+```bash
+pnpm install
+```
+
+Perintah ini menginstall dependency untuk `apps/web`, `apps/api`, dan
+`packages/shared` sekaligus. Jangan dijalankan di dalam folder aplikasi
+sendiri.
+
+### Jalankan web dan API
+
+```bash
+pnpm dev
+```
+
+Perintah ini menjalankan `apps/web` dan `apps/api` bersamaan di terminal yang
+sama.
+
+### Pemeriksaan
+
+```bash
+pnpm lint        # lint semua workspace
+pnpm typecheck   # typecheck semua workspace
+pnpm test        # test semua workspace
+pnpm build       # build semua workspace
+```
+
+Perintah `dev`, `lint`, `typecheck`, `test`, dan `build` tersedia di root
+repository dan menjalankan tiap workspace.
+
+### Database lokal
 
 1. Salin `.env.example` menjadi `.env` dan isi nilai lokal.
-2. Jalankan PostgreSQL lokal dengan Docker Compose.
-3. Install dependency dari root monorepo.
-4. Jalankan migration Prisma.
-5. Jalankan `apps/web` dan `apps/api`.
+2. Jalankan PostgreSQL dengan Docker Compose.
+3. Jalankan migration Prisma (langkah pertama aplikasi API tersedia setelah
+   Milestone 1).
 
 Jangan commit `.env` atau secret apa pun.
 
-## Dokumentasi
+### Dokumentasi
 
 - `docs/prd.md` — kebutuhan produk dan roadmap MVP
 - `docs/team-workflow.md` — workflow tim dan template prompt AI

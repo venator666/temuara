@@ -1,0 +1,14 @@
+{
+  "name": "@temuara/shared",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"shared: hanya tipe, tidak ada server\"",
+    "build": "echo \"shared build: belum ada sumber\"",
+    "lint": "echo \"shared lint: belum terkonfigurasi\"",
+    "typecheck": "echo \"shared typecheck: belum ada sumber TS\"",
+    "test": "echo \"shared test: belum ada tes\""
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
