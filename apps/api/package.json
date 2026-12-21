@@ -1,0 +1,14 @@
+{
+  "name": "@temuara/api",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"api dev: NestJS belum di-scaffold\"",
+    "build": "echo \"api build: belum ada sumber\"",
+    "lint": "echo \"api lint: belum terkonfigurasi\"",
+    "typecheck": "echo \"api typecheck: belum ada sumber TS\"",
+    "test": "echo \"api test: belum ada tes\""
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

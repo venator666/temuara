@@ -1,0 +1,14 @@
+{
+  "name": "@temuara/web",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"web dev: Next.js belum di-scaffold\"",
+    "build": "echo \"web build: belum ada sumber\"",
+    "lint": "echo \"web lint: belum terkonfigurasi\"",
+    "typecheck": "echo \"web typecheck: belum ada sumber TS\"",
+    "test": "echo \"web test: belum ada tes\""
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
