@@ -2,13 +2,26 @@
   "name": "@temuara/web",
   "private": true,
   "scripts": {
-    "dev": "echo \"web dev: Next.js belum di-scaffold\"",
-    "build": "echo \"web build: belum ada sumber\"",
-    "lint": "echo \"web lint: belum terkonfigurasi\"",
-    "typecheck": "echo \"web typecheck: belum ada sumber TS\"",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "echo \"web test: belum ada tes\""
   },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.7.2"
   }
 }
